@@ -1,0 +1,1 @@
+{"name": "Herd Compass", "short_name": "Herd Compass", "start_url": "./", "display": "standalone", "background_color": "#f1f5ef", "theme_color": "#174b36", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}], "id": "./", "scope": "./"}
